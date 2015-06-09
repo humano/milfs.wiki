@@ -30,12 +30,16 @@ Equivale a un campo `date` de HTML5
 Equivale a un campo `email` de HTML5
 ###13. Email envío -> envio
 * aun no implementado
+
 ###14. Mapa -> mapa
 Se mostrará un mapa para que el usuario elija una ubicación
+
 ###15. Imagen -> imagen
 Muestra una utilidad para subir imágenes, si la imagen esta georeferenciada en los metadatos exif y el formulario contiene un campo mapa el mapa se ubicará en las coordenadas de la imágen.
+
 ###16. Rango -> rango
 Equivalente al campo `range` de html 5 donde las opciones son el mínimo valor y el máximo separados por comas `,`
+
 ###17. Texto limitado -> limit
 Equivale a un campo `textarea` de HTML las opciones limitan la cantidad de texto permitido en el campo.
 # Formularios
