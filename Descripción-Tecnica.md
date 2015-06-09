@@ -1,5 +1,43 @@
 # Campos
+## Tipos de Campos 
+### 1. Texto -> text
+Es el equivalente a un input: `text` en HTML osea un campo de texto con pocos caracteres.
+###2. Nota -> `textarea`
+Equivale a un textarea en HTML
+###3. Numérico -> number
+Equivale a un campo `number` de html5
+###4. URL -> url
+El contenido del campo se mostrará dentro de una etiqueta HTML `<a></a>` lo que crea un link al contenido.
+###5. Medio -> media
+El contenido se muestra en un  `IFRAME`  de HTML
+###8. Select -> select
+Equivale a un  `select` de HTML donde las opciones son los valores  separados por comas ','
+###9. Combo select -> combo
+Es un  `Select` dinamico, las opciones se separa por comas',' y a su vez el los select por dos puntos ':'
 
+Ejemplo: `Amazonas:Puerto santander,Amazonas:La chorrera` dará como resultado un primer `select` con el departamento que al ser seleccionado mostrara un segundo `select` con los municipios.
+
+###10. Relación -> relacion
+Relaciona un campo de formulario en otro,  las opciones son:
+`id_form:24 key:144 limit:100`
+`id_form` El formulario del que se llama  el campo relacionado 
+`key` el campo que se consultará de ese formulario.
+`limit` el numero de registros que se mostrará
+los pares de opciones van separados por espacio
+###11. Fecha -> date
+Equivale a un campo `date` de HTML5
+###12. Email -> email
+Equivale a un campo `email` de HTML5
+###13. Email envío -> envio
+* aun no implementado
+###14. Mapa -> mapa
+Se mostrará un mapa para que el usuario elija una ubicación
+###15. Imagen -> imagen
+Muestra una utilidad para subir imágenes, si la imagen esta georeferenciada en los metadatos exif y el formulario contiene un campo mapa el mapa se ubicará en las coordenadas de la imágen.
+###16. Rango -> rango
+Equivalente al campo `range` de html 5 donde las opciones son el mínimo valor y el máximo separados por comas `,`
+###17. Texto limitado -> limit
+Equivale a un campo `textarea` de HTML las opciones limitan la cantidad de texto permitido en el campo.
 # Formularios
 
 # Consultas
