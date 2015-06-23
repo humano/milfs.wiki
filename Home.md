@@ -2,6 +2,7 @@
 
 #Soporte
 Mesa de ayuda en Telegram 
+![QR mesa de ayuda](http://qwerty.co/qr/?d=https://telegram.me/joinchat/024b4ee40207fce728654f5ebb98dd8d)
 [Soporte Telegram](https://telegram.me/joinchat/024b4ee40207fce728654f5ebb98dd8d)
 
 #Procesos
