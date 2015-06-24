@@ -2,6 +2,9 @@ Los formularios anidados es una de las carácteristicas mas interesante de MILFS
 
 Primero se crea el formulario principal en este caso un blog. 
 
+![](https://dl.dropboxusercontent.com/u/2113596/702218083_49280_3444287636447368891.jpg)
+
+
 Ejemplo: http://datos.labmde.org/?id=27
 
 Luego se crea el formulario de "respuesta" en este caso "comentarios" diciendo que es anidado con el formulario de "Blog"
