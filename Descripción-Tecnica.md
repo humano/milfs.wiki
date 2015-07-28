@@ -11,7 +11,10 @@ El contenido del campo se mostrará dentro de una etiqueta HTML `<a></a>` lo que
 ###5. Medio -> media
 El contenido se muestra en un  `IFRAME`  de HTML
 ###6. Campo Buscador
-Para compatibilidad hacia atrás ejecutar esta sentencia SQL.
+#### Parametrización
+El campo se parametriza con los valores `id_form:6 key:88 descripcion:89` donde **id_form** es el formulario donde se buscará, **key** es el campo principal que se guardará en el formulario y **descripción** es el campo que amplia la descripción del campo key y se hará una búsqueda en los dos valores.
+#### Compatibilidad hacia atrás
+Las bases descargadas antes de 20150727  deben ejecutar esta sentencia SQL.
 
 `INSERT INTO `form_tipo_campo` (`id_tipo_campo`, `tipo_campo_nombre`, `tipo_campo_accion`, `activo`) VALUES
 (6, 'Buscador', 'buscador', 1);`
