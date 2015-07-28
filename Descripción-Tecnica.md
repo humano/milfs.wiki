@@ -10,6 +10,10 @@ Equivale a un campo `number` de html5
 El contenido del campo se mostrará dentro de una etiqueta HTML `<a></a>` lo que crea un link al contenido.
 ###5. Medio -> media
 El contenido se muestra en un  `IFRAME`  de HTML
+###6. Campo Buscador
+Para compatibilidad hacia atrás ejecutar esta sentencia SQL.
+`INSERT INTO `form_tipo_campo` (`id_tipo_campo`, `tipo_campo_nombre`, `tipo_campo_accion`, `activo`) VALUES
+(6, 'Buscador', 'buscador', 1);`
 ###8. Select -> select
 Equivale a un  `select` de HTML donde las opciones son los valores  separados por comas ','
 ###9. Combo select -> combo
