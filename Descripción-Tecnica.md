@@ -53,9 +53,13 @@ Equivale a un campo `textarea` de HTML las opciones limitan la cantidad de texto
 
 # Formularios
 ## Crear un Formulario
+Es el botón que te dirige a una serie de campos que debes completar para crear tu formulario. Esos campos son los que se describen a continuación.
 ### Nombre para el formulario
+Es un espacio para escribir el título del formulario que quieres crear.
 ### Descripción
+Es un espacio para agregar una descripción breve sobre el formulario que quieres crear.
 ### Formulario anidado con
+Es una opción para elegir donde quieres anidar tu formulario. Saber más sobre [Formularios Anidados](https://github.com/humano/milfs/wiki/Formularios-Anidados.).
 ### Grupo
 ### Privado - Público
 ### Grabar
