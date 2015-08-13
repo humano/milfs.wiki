@@ -71,5 +71,16 @@ Te permite elegir entre dos opciones:
 Es el botón que te permite grabar la información registrada en los campos anteriores y así crear tu formulario.
 
 # Consultas
+### Desde
+Seleccionas una fecha inicial para abrir tu consulta.
+### Hasta
+Seleccionas una fecha final para cerrar tu consulta.
+**Nota:** Las opciones **Desde** y **Hasta** definen un rango de fechas para realizar consulta.
+
+### Frase a buscar
+En este espacio debes escribir entre los símbolos "%%" la frase o palabra clave con la que quieres realizar tu consulta en los formularios disponibles.
+
+### Formulario
+Te da la opción de seleccionar el formulario específico en el cual quieres consultar la frase o palabra clave que escribiste en **Frase a buscar**.
 
 # Parametrización
