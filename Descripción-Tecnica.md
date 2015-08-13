@@ -50,7 +50,15 @@ Equivalente al campo `range` de html 5 donde las opciones son el mínimo valor y
 
 ###17. Texto limitado -> limit
 Equivale a un campo `textarea` de HTML las opciones limitan la cantidad de texto permitido en el campo.
+
 # Formularios
+## Crear un Formulario
+### Nombre para el formulario
+### Descripción
+### Formulario anidado con
+### Grupo
+### Privado - Público
+### Grabar
 
 # Consultas
 
