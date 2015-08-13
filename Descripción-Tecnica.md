@@ -64,9 +64,11 @@ Es una opción para elegir donde quieres anidar tu formulario. Saber más sobre 
 Es un espacio para escribir una categoría que te permita darle un orden a tus formularios. Cuando tenemos muchos formularios en nuestra interfaz podemos perdernos tratando de encontrar el que necesitamos. La opción "Grupo" te permite asignarle un nombre (categoría) al formulario que lo agrupará con los demás que tengan ese mismo nombre. Así cuando vayas a buscar en **Formularios** puedes filtrar por nombre en el botón **Seleccionar Grupos**. 
 ### Privado - Público
 Te permite elegir entre dos opciones:
-* Privado:
-* Público:
+* **Privado:** Esta opción te permite tener tu formulario para que solo tú puedas acceder y responder a él.
+* **Público:** Esta opción te permite tener tu formulario para que todas las personas puedan acceder y responder a él.
+
 ### Grabar
+Es el botón que te permite grabar la información registrada en los campos anteriores y así crear tu formulario.
 
 # Consultas
 
