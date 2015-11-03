@@ -11,6 +11,10 @@
 
 ![Categorización](http://radio.labmde.org/capturas/Captura%20de%20pantalla%20de%202015-11-02%2019-47-49.png)
 
+![Editor de Plantillas](http://radio.labmde.org/capturas/Captura%20de%20pantalla%20de%202015-11-02%2023-16-19.png)
+
+![Ejemplo](http://radio.labmde.org/capturas/Captura%20de%20pantalla%20de%202015-11-02%2023-19-31.png)
+
 #Timeline (Lineas de Tiempo)
 
 Esta herramienta permite visualizar en forma de linea de tiempo cualquiera de los formularios que tengamos en nuestro MILFS, un ejemplo de esto es el siguiente:
