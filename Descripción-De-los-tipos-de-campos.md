@@ -37,8 +37,7 @@ Equivale a un campo `date` de HTML5
 ###12. Email -> email
 Equivale a un campo `email` de HTML5
 ###13. Email envío -> envio
-* aun no implementado
-
+NVIO DE EMAIL: Agregando un formulario un [Email envío] aparecerá despues de llenarlo un dialogo para enviar el contenido al email, este contenido se puede controlar desde la plantilla [email]para cada formulario, se debe tener en cuenta que para el html embebido en un email no se pueden viscular hojas de estilo externas, por los que todo el cc debe ir dentro de la plantilla
 ###14. Mapa -> mapa
 Se mostrará un mapa para que el usuario elija una ubicación
 
@@ -51,3 +50,17 @@ Equivalente al campo `range` de html 5 donde las opciones son el mínimo valor y
 ###17. Texto limitado -> limit
 Equivale a un campo `textarea` de HTML las opciones limitan la cantidad de texto permitido en el campo.
 
+###18. HTML
+Permite agregar información con formato html.
+
+###19. Password
+
+###20. Campo único
+
+###21. Campo oculto
+
+###22. Base de datos
+
+###23. Timestamp
+
+###24. Funcion
