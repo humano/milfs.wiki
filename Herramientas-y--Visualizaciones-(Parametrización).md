@@ -1,3 +1,16 @@
+#Parametrización
+
+![Vista para parametrizar](http://radio.labmde.org/capturas/Captura%20de%20pantalla%20de%202015-11-02%2019-45-50.png)
+
+![Opciones de parametrización](http://radio.labmde.org/capturas/Captura%20de%20pantalla%20de%202015-11-02%2019-46-43.png)
+
+
+![Plantillas](http://radio.labmde.org/capturas/Captura%20de%20pantalla%20de%202015-11-02%2019-47-11.png)
+
+![Titulos](http://radio.labmde.org/capturas/Captura%20de%20pantalla%20de%202015-11-02%2019-47-22.png)
+
+![Categorización](http://radio.labmde.org/capturas/Captura%20de%20pantalla%20de%202015-11-02%2019-47-49.png)
+
 #Timeline (Lineas de Tiempo)
 
 Esta herramienta permite visualizar en forma de linea de tiempo cualquiera de los formularios que tengamos en nuestro MILFS, un ejemplo de esto es el siguiente:
@@ -31,12 +44,12 @@ geo.php?id=ID_FORM
 
 ** Ejemplo: **
 
-http://datos.labmde.org/geo.php?id=21
+http://datos.labmde.org/map.php?id=21
 
 #Portal
 
 ** Ejemplo: **
-http://datos.labmde.org/galeria.php
+http://datos.labmde.org/portal.php
 
 #Galeria
 
