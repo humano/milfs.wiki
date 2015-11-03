@@ -1,6 +1,12 @@
 #Parametrización
 
+A partir del 1 de Noviembre, la plataforma incorpora una herramienta que permite dar formato, editar los estilos y decidir que campos mostrar en algunas visualizaciones.
+
+Esta para acceder a esta herramienta se ingresa al formulario que se quiere visualizar y se busca el botón de parametrización:
+
 ![Vista para parametrizar](http://radio.labmde.org/capturas/Captura%20de%20pantalla%20de%202015-11-02%2019-45-50.png)
+
+La herramienta ofrece la posibilidad de crear plantillas, definir el campo de titulo, y poner iconos predefinidos a la categorización que se haga de un formulario.
 
 ![Opciones de parametrización](http://radio.labmde.org/capturas/Captura%20de%20pantalla%20de%202015-11-02%2019-46-43.png)
 
