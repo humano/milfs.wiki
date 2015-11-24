@@ -2,9 +2,13 @@
 
 ### Plantillas existentes:
 mapa --> Para parametrizar los mapas
+
 timeline --> Para parametrizar las lineas de tiempo
+
 grid --> Para parametrizar la visualización de directorio
+
 email --> Para parametrizar el envio de emails.
+
 
 A partir del 1 de Noviembre, la plataforma incorpora una herramienta que permite dar formato, editar los estilos y decidir que campos mostrar en algunas visualizaciones.
 
