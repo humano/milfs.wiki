@@ -1,5 +1,5 @@
 # Landingpage
-MILFS cuenta con una página de inicio que muestra una panorámica de los repositorios de datos y además sirve como lanzadera para consultar diferentes aplicaciones según la codificación por URI así:
+MILFS cuenta con una [página de inicio](https://github.com/humano/milfs/blob/master/website/index.php) que muestra una panorámica de los repositorios de datos y además sirve como lanzadera para consultar diferentes aplicaciones según la codificación por URI así:
 
 * e = EMPRESA [http://datos.labmde.org/e1](http://datos.labmde.org/e1)
 * s= SET DE DATOS [http://datos.labmde.org/s31](http://datos.labmde.org/s31)
@@ -11,4 +11,5 @@ MILFS cuenta con una página de inicio que muestra una panorámica de los reposi
 * j=ADDON EMBEBIDO [http://datos.labmde.org/jmachitroll](http://datos.labmde.org/jmachitroll)
 
 Los parámetros basados en GET que se usaban anteriormente son soportados por compatibilidad hacia atrás pero se consideran una mala práctica y serán obsoletos pronto.
+Estas funciones dependen del archivo [.htaccess](https://github.com/humano/milfs/blob/master/website/.htaccess) incluido.
  
