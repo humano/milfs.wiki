@@ -11,8 +11,11 @@
 Cada virtualhost de apache debe tener las siguientes reglas de rewrite
 
 RewriteEngine On
+
     RewriteCond %{HTTP_HOST} ^www\.dominio\.org$
+
     RewriteRule ^/?$ "http\:\/\/dominio\.org\/$1" [R=301,L]
+
     RewriteRule   "^/$"  "/e50"  [R]
 
 
