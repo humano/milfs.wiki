@@ -7,6 +7,12 @@
 Aplicación desarrollada por el equipo #BrigadaDigital en el marco del #EcoHackaton  Jardín Botánico de Bogotá en Diciembre de 2015
 [Ecohackaton 2015](http://jbb.gov.co/jardin/eco-hackathon-2015)
 
+Para llamar la aplicación escanee este código
+
+![QR](https://pbs.twimg.com/media/CVuOE9WWoAUyHZh.png)
+
+
+
 ## DESCRIPCION
 
 Ecoavistador es una aplicativo web diseñado para uso en dispositivos móviles, que permite a través de una serie de formularios estructurados recolectar información de multiples usuarios e interactuar entre usuarios y redes sociales mediante preguntas y respuestas.
