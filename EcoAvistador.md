@@ -60,7 +60,11 @@ Toda pregunta o respuesta es alojado en un una base de datos como un registro ú
 
 Para ser usuario administrador se debe tener aquí si un usuario y una clave con el fin de mantener la seguridad de la información, a los usuarios de les puede asignar diferentes permisos, solo consultar, etc. Aunque en este momento todos los usuarios administrador tienen los mismos privilegios.
 
-La información registrada en la base de datos puede ser exportada en formatos reutilizables CSV para poderlos procesar en otras plataformas. Los registros se pueden depurar desde el usuario administrados para asi hacer mantenimiento a la base de datos 
+![milf](https://pbs.twimg.com/media/CVt3z97WsAAyjAF.jpg:large)
+
+La información registrada en la base de datos puede ser editados y exportada en formatos reutilizables CSV para poderlos procesar en otras plataformas. Los registros se pueden depurar desde el usuario administrados para asi hacer mantenimiento a la base de datos 
+
+![Edicion Milf](https://pbs.twimg.com/media/CVt4mR1WsAAZYcs.jpg)
 
 Todos los datos capturados por Ecoavistador están diponibles en un json por medio de la api en especial para las preguntas http://datos.labmde.org/milfs/api.php?simple&id=74  y http://datos.labmde.org/milfs/api.php?simple&id=76 para las respuesta, segun el protocolo de la api de milfs https://github.com/humano/milfs/wiki/API
 
@@ -71,7 +75,7 @@ Todos los datos capturados por Ecoavistador están diponibles en un json por med
 Licencia y Codigo
 La licencia con que se presenta la aplicación Ecoadministrador es en licencia [Licencia](http://www.fsf.org/news/gplv3_launched) como es el espiritu en el cual ha sido la convocatoria de las Hackatones
 
-Pantallazos
+
 
 
 
