@@ -17,15 +17,17 @@ La aplicación web es desarrollada en [MILFS](https://github.com/humano/milfs)  
 
 ## MANUAL DE USUARIO
 
-Para interactuar con Ecoavistador solo es necesario ir a la URL http://datos.labmde.org/a74 desde cualquier navegador y ya estas en en Home de la aplicación. No se necesita descargar nada en el distpositivo solo empezar a llenar los campos de los formularios.
+Para interactuar con Ecoavistador solo es necesario ir a la URL http://datos.labmde.org/a74 desde cualquier navegador y ya estas en en Home de la aplicación. No se necesita descargar nada en el distpositivo solo empezar a llenar los campos de los formularios. Si se graba el acceso directo como pagina de inicio se crea un icono en el escritorio y asi acceder mas facilmente a la app.
+
+![Icono inicio](https://pbs.twimg.com/media/CVtvhSDVAAA5caY.jpg:large)
 
 ### Usuario Registro/pregunta
 
-Par registrar información se necesita llenar por lo menos el primer campo imagen, esta puede ser una imagen guardada o la aplicación llama a la cámara del dispositivo para tomar la foto. Luego se puede dar grabar y ya con eso se captura el dato.
+Par registrar información se necesita llena el primer campo imagen,puede ser una imagen guardada o se toma con el telefono. Luego se puede dar grabar y ya con eso se captura el dato. Pero...
 
 ![Formulario de captura](https://pbs.twimg.com/media/CVtqawLWcAAVi9S.jpg:large)
 
-Si el usuario quiere dar semántica a la imagen de be llenar los siguientes campos, hacer una pregunta o descripción en el campo de DATOS DE LA IMAGEN y/o anexar la información de localización. 
+Si el usuario quiere dar semántica a la imagen se llenan los siguientes campos, DATOS DE LA IMAGEN y/o anexar la información de localización. 
 
 Para geolocalizar la imagen nos dirigimos al campo mapa y en donde dice _Ejemplo:El libano, tolima, colombia_ escribimos en texto la toponimia del lugar donde registramos la foto por _Ejemplo : Jardin Botanico, bogota , colombia_ y damos click en el icono de lupa, esto nos trae el mapa del entorno donde ha sido tomada la foto y arrastrando el mapa y moviendo el pin damos precisión al registro. Luego damos GRABAR y el registro es completado.Nota. Podemos hacer los gestos de Zoom in o Zoom out en el mapa con los dos dedos como se hace cuando vemos fotos.
 
@@ -60,13 +62,16 @@ Para ser usuario administrador se debe tener aquí si un usuario y una clave con
 
 La información registrada en la base de datos puede ser exportada en formatos reutilizables CSV para poderlos procesar en otras plataformas. Los registros se pueden depurar desde el usuario administrados para asi hacer mantenimiento a la base de datos 
 
+Todos los datos capturados por Ecoavistador están diponibles en un json por medio de la api en especial para las preguntas http://datos.labmde.org/milfs/api.php?simple&id=74  y http://datos.labmde.org/milfs/api.php?simple&id=76 para las respuesta, segun el protocolo de la api de milfs https://github.com/humano/milfs/wiki/API
+
+![json](https://pbs.twimg.com/media/CVtzz_QWoAAf7Li.jpg)
+
 ## LICENCIA
 
 Licencia y Codigo
 La licencia con que se presenta la aplicación Ecoadministrador es en licencia [Licencia](http://www.fsf.org/news/gplv3_launched) como es el espiritu en el cual ha sido la convocatoria de las Hackatones
 
 Pantallazos
-
 
 
 
