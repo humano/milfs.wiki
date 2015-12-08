@@ -73,7 +73,8 @@ Todos los datos capturados por Ecoavistador están diponibles en un json por med
 ## LICENCIA
 
 Licencia y Codigo
-La licencia con que se presenta la aplicación Ecoadministrador es en licencia [Licencia](http://www.fsf.org/news/gplv3_launched) como es el espiritu en el cual ha sido la convocatoria de las Hackatones
+
+La licencia con que se presenta la aplicación Ecoadministrador es en licencia GPLv3  [Licencia](http://www.fsf.org/news/gplv3_launched) como es el espiritu en el cual ha sido la convocatoria de la Hackaton.
 
 
 
