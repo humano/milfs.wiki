@@ -23,13 +23,26 @@ Para interactuar con Ecoavistador solo es necesario ir a la URL http://datos.lab
 
 Par registrar información se necesita llenar por lo menos el primer campo imagen, esta puede ser una imagen guardada o la aplicación llama a la cámara del dispositivo para tomar la foto. Luego se puede dar grabar y ya con eso se captura el dato.
 
+![Formulario de captura](https://pbs.twimg.com/media/CVtqawLWcAAVi9S.jpg:large)
+
 Si el usuario quiere dar semántica a la imagen de be llenar los siguientes campos, hacer una pregunta o descripción en el campo de DATOS DE LA IMAGEN y/o anexar la información de localización. 
 
 Para geolocalizar la imagen nos dirigimos al campo mapa y en donde dice _Ejemplo:El libano, tolima, colombia_ escribimos en texto la toponimia del lugar donde registramos la foto por _Ejemplo : Jardin Botanico, bogota , colombia_ y damos click en el icono de lupa, esto nos trae el mapa del entorno donde ha sido tomada la foto y arrastrando el mapa y moviendo el pin damos precisión al registro. Luego damos GRABAR y el registro es completado.Nota. Podemos hacer los gestos de Zoom in o Zoom out en el mapa con los dos dedos como se hace cuando vemos fotos.
 
+![Geolocalizacion](https://pbs.twimg.com/media/CVtql42UsAIgpoo.jpg:large)
+
+
 ### Usuario Respuesta
 
 Si un usuario ha hecho una pregunta en un registro entonces otro usuario puede dar respuesta a esa pregunta en el boton verde RESPUESTA eso despliega un formulario anidado en el formulario registro y se puede como en el anterior caso llenar los campos esta vez con la respuesta, en ambos casos pregunta o respuesta cualquier usuario sin logearse en la plataforma puede preguntar o responder. En el formulario respuesta hay un campo adicional que es Wikipedia/Wikispecies en donde la persona que respunde puede ampliar su respuesta anexando una URL, en este caso se sugiere Wikipedia pero el usuario puede usar cualaquier URL ( en este caso podría sugerirse el inventario de especies vivas del Jardin )
+
+VISUALIZACION DE INFORMACION
+
+La información se visualiza como unas tarjetas que contienen los datos del registro los cuales son servidos en HTML, todos los datos registrados en la base de datos que contienen información geográfica se muestran en un mapa que autimáticamente el sistema va generando.
+
+![Mapa ](https://pbs.twimg.com/media/CVtr8ZvUYAA179F.jpg:large)
+
+
 
 ## Componentes sociales
 
@@ -51,7 +64,6 @@ Licencia y Codigo
 La licencia con que se presenta la aplicación Ecoadministrador es en licencia [Licencia](http://www.fsf.org/news/gplv3_launched) como es el espiritu en el cual ha sido la convocatoria de las Hackatones
 
 Pantallazos
-
 
 
 
