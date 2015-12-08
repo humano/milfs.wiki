@@ -1,5 +1,5 @@
 # ECOAVISTADOR
-[Home de la Aplicación](http://datos.labmde.org/a74) Version Aplpha
+[Home de la Aplicación](http://datos.labmde.org/a74) Version Alpha
 
 ![Logo](https://pbs.twimg.com/profile_images/673608771785072641/4t7ul6l5.jpg)
 
