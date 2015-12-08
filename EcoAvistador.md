@@ -36,12 +36,14 @@ Para geolocalizar la imagen nos dirigimos al campo mapa y en donde dice _Ejemplo
 
 Si un usuario ha hecho una pregunta en un registro entonces otro usuario puede dar respuesta a esa pregunta en el boton verde RESPUESTA eso despliega un formulario anidado en el formulario registro y se puede como en el anterior caso llenar los campos esta vez con la respuesta, en ambos casos pregunta o respuesta cualquier usuario sin logearse en la plataforma puede preguntar o responder. En el formulario respuesta hay un campo adicional que es Wikipedia/Wikispecies en donde la persona que respunde puede ampliar su respuesta anexando una URL, en este caso se sugiere Wikipedia pero el usuario puede usar cualaquier URL ( en este caso podría sugerirse el inventario de especies vivas del Jardin )
 
+![Respuesta](https://pbs.twimg.com/media/CVtvhSDVAAA5caY.jpg:large)
+
+
 VISUALIZACION DE INFORMACION
 
 La información se visualiza como unas tarjetas que contienen los datos del registro los cuales son servidos en HTML, todos los datos registrados en la base de datos que contienen información geográfica se muestran en un mapa que autimáticamente el sistema va generando.
 
 ![Mapa ](https://pbs.twimg.com/media/CVtr8ZvUYAA179F.jpg:large)
-
 
 
 ## Componentes sociales
