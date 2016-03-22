@@ -92,3 +92,5 @@ Es parecido al campo "Select" pero crea casillas de selección
 ###27. Radio agrupado linea
 
 ###28. Radio agrupado campos
+
+Ejemplo de como hacer una matrix de campos tipo radio: https://www.youtube.com/watch?v=wU-zIe2tiVw
