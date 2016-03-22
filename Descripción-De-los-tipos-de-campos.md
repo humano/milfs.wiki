@@ -51,15 +51,18 @@ Equivalente al campo `range` de html 5 donde las opciones son el mínimo valor y
 Equivale a un campo `textarea` de HTML las opciones limitan la cantidad de texto permitido en el campo.
 
 ###18. HTML
-Permite agregar información con formato html.
+Permite agregar información con formato html. Actualmente incluye un editor HTML para mejorar la usabilidad.
 
 ###19. Password
 
+Permite crear un password único para un datos especifico, con este password se puede editar luego el dato ingresado.
 ###20. Campo único
 
 ###21. Campo oculto
 
 ###22. Base de datos
+
+Este campo funciona haciendo una consulta sql a una tabla que este dentro de la misma basededatos del tipo SELECT *  FROM $tabla WHERE $descripcion1 like '$valor%%' GROUP BY $key limit 50 y creando un select 
 
 ###23. Timestamp
 
