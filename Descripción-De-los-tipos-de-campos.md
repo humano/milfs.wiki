@@ -90,6 +90,7 @@ Es parecido al campo "Select" pero crea casillas de selección
 ###26. Formulario Vinculado
 
 Incluye los campos de un formulario en otro formulario para ser llenados en conjunto.
+Al momento de crear el campo, se indica en la parte de "valores predefinidos" el id del formulario a vincular.
 
 ###27. Radio agrupado linea
 
