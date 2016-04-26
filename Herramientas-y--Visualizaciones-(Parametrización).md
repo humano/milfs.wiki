@@ -3,11 +3,13 @@
 ### Plantillas existentes:
 Las plantillas de visualización deben tener el nombre de la plantilla, es decir, mapa, timeline, grid etc.
 
+landingpage --> Es la plantilla que utiliza MILFS para mostrar en la visualización estandar de la herramienta 
+
 mapa --> Para parametrizar los mapas
 
 timeline --> Para parametrizar las lineas de tiempo
 
-grid --> Para parametrizar la visualización de directorio
+grid --> Para parametrizar la visualización de directorio y cuando se utiliza el buscador
 
 email --> Para parametrizar el envio de emails.
 
