@@ -13,9 +13,11 @@ grid --> Para parametrizar la visualización de directorio y cuando se utiliza e
 
 email --> Para parametrizar el envio de emails.
 
-$nombre[id_campo] --> Para leer el nombre del campo en las plantillas
-
 relacion --> Para crear una plantilla para los campos relación que se muestran en otros formularios.
+
+### Uso de las plantillas:
+
+$nombre[id_campo] --> Para leer el nombre del campo en las plantillas
 
 
 A partir del 1 de Noviembre, la plataforma incorpora una herramienta que permite dar formato, editar los estilos y decidir que campos mostrar en algunas visualizaciones.
