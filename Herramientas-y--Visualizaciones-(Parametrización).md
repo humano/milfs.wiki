@@ -1,6 +1,8 @@
 #Parametrización
 
 ### Plantillas existentes:
+Las plantillas de visualización deben tener el nombre de la plantilla, es decir, mapa, timeline, grid etc.
+
 mapa --> Para parametrizar los mapas
 
 timeline --> Para parametrizar las lineas de tiempo
@@ -10,6 +12,8 @@ grid --> Para parametrizar la visualización de directorio
 email --> Para parametrizar el envio de emails.
 
 $nombre[id_campo] --> Para leer el nombre del campo en las plantillas
+
+relacion --> Para crear una plantilla para los campos relación que se muestran en otros formularios.
 
 
 A partir del 1 de Noviembre, la plataforma incorpora una herramienta que permite dar formato, editar los estilos y decidir que campos mostrar en algunas visualizaciones.
