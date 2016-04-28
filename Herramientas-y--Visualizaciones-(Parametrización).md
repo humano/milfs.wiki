@@ -17,6 +17,20 @@ relacion --> Para crear una plantilla para los campos relación que se muestran 
 
 ### Uso de las plantillas:
 
+Las plantillas se crean utilizando html y css3, Milfs utiliza Bootstrap como base para el css y tambien se puede utilizar los temas gratuitos de https://bootswatch.com/ hacemos una plantilla para mostrar la información de diferentes formas, para ello es necesario llamar los campos que tenemos asociado a un formulario y estas son las formas de llamarlos:
+
+$campo_limpio --> Muestra el campo sin HTML
+
+$campo_limpio_80 --> Muestra solo 80 caracteres del contenido del campo sin HTML
+
+$campo --> Muestra el campo con HTML si contiene.
+
+$campo_40 --> Muestra 40 caracteres 
+
+$campo_80 --> Muestra 80 Caracteres
+
+$campo_55 --> Muestra 55 Caracteres
+
 $nombre[id_campo] --> Para leer el nombre del campo en las plantillas
 
 
