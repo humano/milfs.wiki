@@ -34,7 +34,7 @@ $campo_55 --> Muestra 55 Caracteres
 $nombre[id_campo] --> Para leer el nombre del campo en las plantillas
 
 
-A partir del 1 de Noviembre, la plataforma incorpora una herramienta que permite dar formato, editar los estilos y decidir que campos mostrar en algunas visualizaciones.
+A partir del 1 de Noviembre de 2015, la plataforma incorpora una herramienta que permite dar formato, editar los estilos y decidir que campos mostrar en algunas visualizaciones.
 
 Esta para acceder a esta herramienta se ingresa al formulario que se quiere visualizar y se busca el botón de parametrización:
 
