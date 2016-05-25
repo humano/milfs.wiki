@@ -35,6 +35,8 @@ $campo_55 --> Muestra 55 Caracteres
 
 $nombre[id_campo] --> Para leer el nombre del campo en las plantillas
 
+$fecha --> Muestra la fecha de publicación de los datos.
+
 
 A partir del 1 de Noviembre de 2015, la plataforma incorpora una herramienta que permite dar formato, editar los estilos y decidir que campos mostrar en algunas visualizaciones.
 
