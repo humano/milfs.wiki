@@ -15,6 +15,8 @@ email --> Para parametrizar el envio de emails.
 
 relacion --> Para crear una plantilla para los campos relación que se muestran en otros formularios.
 
+resaltado --> Plantilla que se utiliza cuando se elige un campo como resaltado para un formulario.
+
 ### Uso de las plantillas:
 
 Las plantillas se crean utilizando html y css3, Milfs utiliza Bootstrap como base para el css y tambien se puede utilizar los temas gratuitos de https://bootswatch.com/ hacemos una plantilla para mostrar la información de diferentes formas, para ello es necesario llamar los campos que tenemos asociado a un formulario y estas son las formas de llamarlos:
