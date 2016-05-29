@@ -17,6 +17,7 @@ El contenido se muestra en un  `IFRAME`  de HTML
 
 ###6. Campo Buscador
 Crea un buscador de todos los datos de un formulario.
+Espera los valores id_form:2 key:789 descripcion:790 separados por espacio
 #### Parametrización
 El campo se parametriza con los valores `id_form:6 key:88 descripcion:89` donde **id_form** es el formulario donde se buscará, **key** es el campo principal que se guardará en el formulario y **descripción** es el campo que amplia la descripción del campo key y se hará una búsqueda en los dos valores.
 #### Compatibilidad hacia atrás
