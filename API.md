@@ -29,7 +29,7 @@ editado, debería filtrarse por timestamp para conocer su ultima
 versión o vesiones anteriores.
 
 
-http://datos.labmde.org/api.php?dato=52772
+https://tupale.co/milfs/api.php?dato=52772
 Consulta la info sobre un dato en concreto pasando  el id del dato
 como parametro.
 
@@ -37,11 +37,11 @@ Para entender el manejo de la api se debe tener en cuenta lo siguiente:
 
 Cuando se crea un formulario MILF le asigna un ID unico a cada formulario que aparece en el JSON como: "form_id": pero esto solo es util si se quiere hacer referencia al fomulario especifico llamando la API sin ningun parametro, asi:
 
-http://datos.labmde.org/api.php
+https://tupale.co/milfs/api.php
 
 Si se quiere leer los datos en un formulario especifico la api se llama de la siguiente forma:
 
-http://datos.labmde.org/api.php?id=19
+https://tupale.co/milfs/api.php?id=19
 
 De esta forma la API nos entrega todos los datos, para hacer ejercicios de visualizacion de datos lo recomendable es utilizar los ID de los campos, especificado en el JSON asi: "id_campo"
 Cada campo asociado a un formulario se le asigna un ID unico.
@@ -80,19 +80,19 @@ Ahora para usar la imagen se debe completar la URL, como se ve en los siguientes
 
 **Para usar la imagen de 600px**
 
-http://datos.labmde.org/milfs/images/secure/?file=600/7b2deb5cb4580984c8acd71c09e0f1f1.jpg
+https://tupale.co/milfs/images/secure/?file=600/7b2deb5cb4580984c8acd71c09e0f1f1.jpg
 
 **Para usar la imagen de 300px**
 
-http://datos.labmde.org/milfs/images/secure/?file=300/7b2deb5cb4580984c8acd71c09e0f1f1.jpg
+https://tupale.co/milfs/images/secure/?file=300/7b2deb5cb4580984c8acd71c09e0f1f1.jpg
 
 **Para usar la imagen de 150px**
 
-http://datos.labmde.org/milfs/images/secure/?file=150/7b2deb5cb4580984c8acd71c09e0f1f1.jpg
+https://tupale.co/milfs/images/secure/?file=150/7b2deb5cb4580984c8acd71c09e0f1f1.jpg
 
 **Para usar la imagen FULL o Original**
 
-http://datos.labmde.org/milfs/images/secure/?file=full/7b2deb5cb4580984c8acd71c09e0f1f1.jpg
+https://tupale.co/milfs/images/secure/?file=full/7b2deb5cb4580984c8acd71c09e0f1f1.jpg
 
 **Nota:** Es importante que observe que el JSON entrega el dato de la siguiente forma: 
 ~~~
