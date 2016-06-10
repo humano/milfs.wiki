@@ -21,7 +21,7 @@ presentacion ---> Plantilla para crear presentaciones utilizando una visualizaci
 
 ###Ejemplo de plantilla presentación
 
-  <section data-transition= '$campo_limpio[868]'>
+  <section data-transition= \'$campo_limpio[868]\'>
 					<h2> $campo_limpio[144]  </h2>
 
 
