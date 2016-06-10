@@ -17,6 +17,20 @@ relacion --> Para crear una plantilla para los campos relación que se muestran 
 
 resaltado --> Plantilla que se utiliza cuando se elige un campo como resaltado para un formulario.
 
+presentacion ---> Plantilla para crear presentaciones utilizando una visualización como el siguiente ejemplo: https://tupale.co/presentacion.php?id=179#/ (Si se le da guardar a la pagina desde el navegador descarga un archivo html con la presentación.
+
+###Ejemplo de plantilla presentación
+`<section data-transition= '$campo_limpio[868]'>
+					<h2> $campo_limpio[144]  </h2>
+
+
+					<p><strong> $campo[726] </strong></p>
+					<p>
+                                     $campo[167]  
+					</p>
+</section>`
+
+
 ### Uso de las plantillas:
 
 Las plantillas se crean utilizando html y css3, Milfs utiliza Bootstrap como base para el css y tambien se puede utilizar los temas gratuitos de https://bootswatch.com/ hacemos una plantilla para mostrar la información de diferentes formas, para ello es necesario llamar los campos que tenemos asociado a un formulario y estas son las formas de llamarlos:
