@@ -20,7 +20,8 @@ resaltado --> Plantilla que se utiliza cuando se elige un campo como resaltado p
 presentacion ---> Plantilla para crear presentaciones utilizando una visualización como el siguiente ejemplo: https://tupale.co/presentacion.php?id=179#/ (Si se le da guardar a la pagina desde el navegador descarga un archivo html con la presentación.
 
 ###Ejemplo de plantilla presentación
-`<section data-transition= '$campo_limpio[868]'>
+`
+<section data-transition= '$campo_limpio[868]'>
 					<h2> $campo_limpio[144]  </h2>
 
 
@@ -28,7 +29,8 @@ presentacion ---> Plantilla para crear presentaciones utilizando una visualizaci
 					<p>
                                      $campo[167]  
 					</p>
-</section>`
+</section>
+`
 
 
 ### Uso de las plantillas:
