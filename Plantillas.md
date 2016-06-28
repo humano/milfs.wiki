@@ -6,6 +6,7 @@
 
 #### Mapa
 
+Plantilla utilizada para las fichas del mapa: https://redhuerteros.org/milfs/map.php?id=43
 
 ```html
 <div class='alert alert-success'>
@@ -42,6 +43,8 @@
 ``` 
 
 #### Landingpage
+Ejemplo de plantilla: https://redhuerteros.org/I346c3ebbb0be517c3ae4bb46c4cd6142
+
 ```html
 <div >
   <div  class= 'row'> 
@@ -83,3 +86,158 @@
 </div>
 ```
 
+### Caracterización de Huertas
+Ejemplo de plantilla: https://redhuerteros.org/Iae0da2dec7eb0c74409aafca3f93969f
+
+```html
+<div class='col-md-12 panel panel-default'>
+
+$campo[508]  
+
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[523]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[523]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[524]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[524]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[525]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[525]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[526]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[526]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[527]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[527]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[528]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[528]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[529]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[529]
+  </div>
+</div>
+<div class='col-sm-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[531]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[531]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[555]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[555]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[554]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[554]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[530]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[530]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[532]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[532]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[533]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[533]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[534]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[534]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[535]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[535]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[536]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[536]
+  </div>
+</div>
+<div class='col-md-6 panel panel-success'>
+  <div class='panel-heading'>
+    <h3 class='panel-title'>$nombre[556]</h3>
+  </div>
+  <div class='panel-body'>
+    $campo_limpio[556]
+  </div>
+</div>
+
+<div class='col-md-12 alert alert-success'>
+ <a class='btn btn-primary' href='http://redhuerteros.org/I$control' target=_blank> Compartir </a> 
+<a target ='redes' class='btn btn-primary'href='http://twitter.com/share?url=https://redhuerteros.org/i$control&text=Más información sobre: $campo_limpio[222]   @RedHuerteros'>
+<i class='fa fa-twitter'></i>Twitter</a>
+<a target ='redes' class='btn btn-primary' href='https://www.facebook.com/sharer/sharer.php?u=https://redhuerteros.org/i$control'> <i class='fa fa-facebook'></i>Facebook
+</a>
+</div>
+
+</div>
+```
