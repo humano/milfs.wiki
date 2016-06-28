@@ -6,7 +6,8 @@
 
 #### Mapa
 
-´´´
+
+```html
 <div class='alert alert-success'>
   <div  class= ' row'> 
     <div class='col-sm-4'>
@@ -38,4 +39,4 @@
    </div>
 </div>
 </div>
-´´´ 
+``` 
