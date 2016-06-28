@@ -1,5 +1,7 @@
 # Ejemplos de plantillas utilizadas en algunos de los proyectos de Tupale.
 
+Estas plantillas utilizan CSS3 y HTML5, las plantillas utilizan los campos asociados a cada formulario para utilizarlas debe cambiar los ID de los campos asociados a cada plantilla.
+
 ## Plantillas Red de Huerteros.
 
 ### Base de datos de Huertas
