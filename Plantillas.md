@@ -241,3 +241,55 @@ $campo[508]
 
 </div>
 ```
+
+### Enlaces de interes 
+
+Ejemplo de plantilla: https://redhuerteros.org/I4afe1370ed1c4315b015badb350ebd35
+
+```html
+<div class='alert alert-success' style='word-wrap: break-word !important;'>
+  <div  class= ' row'> 
+    <div class='col-sm-4'>
+      <img  class='img img-responsive img-rounded' src='/milfs/images/secure/?file=300/$campo[220]'  /> 
+      <br>
+  <a class='btn btn-primary' href='http://redhuerteros.org/I$control' target='_blank'> Compartir </a> 
+<a target ='redes' class='btn btn-primary' href='http://twitter.com/share?url=https://redhuerteros.org/i$control&text=$campo_limpio[537] /  $campo_limpio[543]  @RedHuerteros'>
+<i class='fa fa-twitter'></i> Twitter</a>
+<a target ='redes' class='btn btn-primary' href='https://www.facebook.com/sharer/sharer.php?u=https://redhuerteros.org/i$control'> <i class='fa fa-facebook'> Facebook</i> </a>
+    </div>  
+    <div class='col-sm-8'> 
+   <h2>  $campo_limpio[537] </h2>   
+   <ul >
+       <li ><strong> Enlace: </strong><a href='$campo_limpio[543]' target='_blank'> Visitar / Descargar: $campo_limpio[537]</a> </li>
+       <li ><strong> Resumen: </strong>$campo_limpio[544] </li>
+       <li ><strong>Fuente:</strong> $campo_limpio[697] </li> 
+      <li > <strong> Etiquetas: </strong> $campo_limpio[539]  </li>
+   </ul>
+<img src='https://qwerty.co/qr/?d=https://redhuerteros.org/i$control' alt='$control' title='' style='width:20%' ;'' class='img img-responsive img-rounded center-block'>
+   </div>
+</div>
+</div>
+```
+
+### Resaltado
+
+Ejemplo de plantilla: https://redhuerteros.org/e50
+
+```html
+<div class='alert alert-success' style='word-wrap: break-word !important;'>
+  <div  class= ' row'> 
+    <div class='col-sm-4'>
+      <img  class='img img-responsive img-rounded' src='/milfs/images/secure/?file=300/$campo[220]'  /> 
+    </div>  
+    <div class='col-sm-8'> 
+   <h2>  $campo_limpio[537] </h2>   
+   <ul >
+       <li ><strong> Enlace: </strong><a href='$campo_limpio[543]' target='_blank'> Visitar / Descargar: $campo_limpio[537]</a> </li>
+       <li ><strong> Resumen: </strong>$campo_limpio[544] </li>
+       <li ><strong>Fuente:</strong> $campo_limpio[697] </li> 
+      <li > <strong> Etiquetas: </strong> $campo_limpio[539]  </li>
+   </ul>
+   </div>
+</div>
+</div>
+```
