@@ -293,3 +293,37 @@ Ejemplo de plantilla: https://redhuerteros.org/e50
 </div>
 </div>
 ```
+
+### Plantilla tipo Blog
+
+```html
+<div class='container-fluid'>
+        <span class='badge'> $campo_limpio[153]  </span>
+	<h2> $campo_limpio[729] | <small> $campo_limpio[771] </small></h2>
+		<div style='max-width:20%; float:left; margin: 10px;'>
+		<img  style='' class='img img-responsive img-rounded' src='milfs/images/secure/?file=300/$campo[728]'  />  
+		</div>
+		<div style='width:30%; float:right; margin: 10px;'>
+		<strong class='text-warning'> $campo[726] </strong>
+		</div>
+	<p> $campo[727]  </p>
+	<div style='max-width:20%; float:left; margin: 10px;'>
+ $campo[23] 
+        </div>
+        
+	<small class='clearfix' style='display:block;overflow: none;'>Publicacion: $fecha </small>
+</div>
+```
+
+### Plantilla ejemplo de blog
+
+```html
+<div class='panel panel-primary'>
+  <div class='panel-heading'>
+    <a href='/milfs/images/secure/?file=full/$campo[713]' data-type='image' data-toggle='lightbox' data-title='' data-footer=' $campo_limpio[714] '><img style='margin: 10px; float: left; max-width:50%' class='img img-responsive img-rounded' src='/milfs/images/secure/?file=300/$campo[713]'> </a
+    <h3 class='panel-title'><h2 >$campo_limpio[717]  </h2> </h3>
+  </div>
+  <div class='panel-body'>
+$campo[716]  </div>
+</div>
+```
