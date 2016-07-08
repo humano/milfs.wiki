@@ -15,6 +15,8 @@ email --> Para parametrizar el envio de emails.
 
 relacion --> Para crear una plantilla para los campos relación que se muestran en otros formularios.
 
+relacion_drop --> Para crear la plantilla cuando se usan campos relación como filtros
+
 resaltado --> Plantilla que se utiliza cuando se elige un campo como resaltado para un formulario.
 
 presentacion ---> Plantilla para crear presentaciones utilizando una visualización como el siguiente ejemplo: https://tupale.co/presentacion.php?id=179#/ (Si se le da guardar a la pagina desde el navegador descarga un archivo html con la presentación.
