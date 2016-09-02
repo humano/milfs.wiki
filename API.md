@@ -100,3 +100,10 @@ https://tupale.co/milfs/images/secure/?file=full/7b2deb5cb4580984c8acd71c09e0f1f
 ~~~
 
 Cada imagen queda codificada de la siguiente forma: 7b2deb5cb4580984c8acd71c09e0f1f1.jpg que sera el nombre de la imagen asignada por el sistema.
+
+## API Simple
+
+La api simple es una consulta que genera una api tipo clave / valor. Se utiliza agregando al final de cada dirección de acceso a una API el paremetro: &tipo=simple 
+
+**Ejemplo:**
+https://tupale.co/milfs/api.php?id=6&tipo=simple 
