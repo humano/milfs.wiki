@@ -329,3 +329,14 @@ Ejemplo de plantilla: https://redhuerteros.org/e50
 $campo[716]  </div>
 </div>
 ```
+
+
+### Plantilla ejemplo de Timeline
+
+```
+<li id='#$control' > 
+<img  class='img img-responsive img-rounded' src='https://a.algoestapasando.cc/milfs/images/secure/?file=300/$campo[713]'  />
+<h1>$campo[717]</h1>
+<p>$campo[716]<p> 
+</li> 
+```
