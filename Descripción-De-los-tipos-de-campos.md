@@ -53,14 +53,14 @@ Equivale a un campo `date` de HTML5
 ###12. Email -> email
 Equivale a un campo `email` de HTML5
 
-###13. Email envío -> envio
-NVIO DE EMAIL: Agregando un formulario un [Email envío] aparecerá despues de llenarlo un dialogo para enviar el contenido al email, este contenido se puede controlar desde la plantilla [email]para cada formulario, se debe tener en cuenta que para el html embebido en un email no se pueden viscular hojas de estilo externas, por los que todo el cc debe ir dentro de la plantilla
+###13. Email envío -> envío
+ENVIO DE EMAIL: Agregando a un formulario un [Email envío] aparece después de llenarlo, un dialogo para enviar el contenido al email, este contenido puede controlarse desde la plantilla [email] para cada formulario, se debe tener en cuenta que para el html embebido en un email no se pueden vincular hojas de estilo externas, por lo que todo el contenido debe ir dentro de la plantilla
 
 ###14. Mapa -> mapa
 Se mostrará un mapa para que el usuario elija una ubicación
 
 ###15. Imagen -> imagen
-Muestra una utilidad para subir imágenes, si la imagen esta georeferenciada en los metadatos exif y el formulario contiene un campo mapa el mapa se ubicará en las coordenadas de la imágen.
+Muestra una utilidad para subir imágenes, si la imagen esta georeferenciada en los metadatos exif y el formulario contiene un campo mapa el mapa se ubicará en las coordenadas de la imagen.
 
 ###16. Rango -> rango
 Equivalente al campo `range` de html 5 donde las opciones son el mínimo valor y el máximo separados por comas `,`
@@ -83,7 +83,7 @@ Este campo funciona haciendo una consulta sql a una tabla que este dentro de la 
 
 ###22. Timestamp
 
-###23. Funcion
+###23. Función
 
 ###24. Checkbox
 Es parecido al campo "Select" pero crea casillas de selección
