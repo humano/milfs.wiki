@@ -35,11 +35,11 @@ Permite agregar información con formato html. Actualmente incluye un editor HTM
 Equivale a un  `select` de HTML donde las opciones son los valores  separados por comas ','
 
 ###9. Combo select -> combo
-Es un  `Select` dinamico, las opciones se separa por comas',' y a su vez el los select por dos puntos ':'
+Es un  `Select` dinámico, las opciones se separan por comas',' y a su vez los select por dos puntos ':'
 
 Ejemplo: `Amazonas:Puerto santander,Amazonas:La chorrera` dará como resultado un primer `select` con el departamento que al ser seleccionado mostrara un segundo `select` con los municipios.
 
-###10. Relación -> relacion
+###10. Relación -> relación
 Relaciona un campo de formulario en otro,  las opciones son:
 `id_form:24 key:144 limit:100`
 `id_form` El formulario del que se llama  el campo relacionado 
