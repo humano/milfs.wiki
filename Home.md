@@ -19,7 +19,7 @@ Mesa de ayuda en Telegram
 * Diseño de formularios para la captura de datos
 * Prestaciones de georeferencia de datos
 * Presentación de datos geográficos como mapa
-* Presentación de datos geograficos como geoJson
+* Presentación de datos geográficos como geoJson
 * Formularios anidados para control de procesos
 * Manejo de formularios publico o privados
 * Consulta de datos
