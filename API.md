@@ -1,20 +1,20 @@
 # API de MILFS
 
 El api consulta a nivel local todos los datos si se ha logueado en el
-sistema a nivel remoto o sin logueo los datos de los formularios que
-se han marcado como de contenido publico.
+sistema a nivel remoto o sin logueo, los datos de los formularios que
+se han marcado como de contenido público.
 
 http://localhost/milfs/api.php
 Consulta cuales formularios hay en la instancia.
 
 http://localhost/milfs/api.php?id=3
 Consulta todo el contenido que se ha introducido en un formulario
-pasándole el id como parametro.
+pasándole el id como parámetro.
 
 http://localhost/milfs/api.php?identificador=04718326a4922f93d9f7b5f6f682d111
 
 
-Para que se muestren las imagenes por medio de la api.php en las versiones antes del 20150218 
+Para que se muestren las imágenes por medio de la api.php en las versiones antes del 20150218 
 se debe hacer la siguiente entrada en el mysql
 
 INSERT INTO `form_campos` (`id`, `id_especialista`, `id_empresa`, `campo_nombre`, `campo_descripcion`, `campo_tipo`, `campo_area`, `orden`, `activo`, `identificador`, `bloqueo`, `tipo_contenido`) VALUES
@@ -22,11 +22,11 @@ INSERT INTO `form_campos` (`id`, `id_especialista`, `id_empresa`, `campo_nombre`
 
 
 Consulta todos los datos que se han llenado en cada formulario pasando
-el identificador como parametro, cabe anotar que cuando se edita un
+el identificador como parámetro, cabe anotar que cuando se edita un
 formulario se guarda la versión anterior de este campo por lo que si
 se quiere conocer el estado actual de un formulario que ha sido
 editado, debería filtrarse por timestamp para conocer su ultima
-versión o vesiones anteriores.
+versión o versiones anteriores.
 
 
 https://tupale.co/milfs/api.php?dato=52772
@@ -35,20 +35,20 @@ como parametro.
 
 Para entender el manejo de la api se debe tener en cuenta lo siguiente:
 
-Cuando se crea un formulario MILF le asigna un ID unico a cada formulario que aparece en el JSON como: "form_id": pero esto solo es util si se quiere hacer referencia al fomulario especifico llamando la API sin ningun parametro, asi:
+Cuando se crea un formulario MILFS le asigna un ID único a cada formulario que aparece en el JSON como: "form_id": pero esto solo es útil si se quiere hacer referencia al formulario específico llamando la API sin ningún parámetro, así:
 
 https://tupale.co/milfs/api.php
 
-Si se quiere leer los datos en un formulario especifico la api se llama de la siguiente forma:
+Si se quiere leer los datos en un formulario especifico, la api se llama de la siguiente forma:
 
 https://tupale.co/milfs/api.php?id=19
 
-De esta forma la API nos entrega todos los datos, para hacer ejercicios de visualizacion de datos lo recomendable es utilizar los ID de los campos, especificado en el JSON asi: "id_campo"
-Cada campo asociado a un formulario se le asigna un ID unico.
+De esta forma la API nos entrega todos los datos, para hacer ejercicios de visualización de datos lo recomendable es utilizar los ID de los campos, especificado en el JSON así: "id_campo"
+Cada campo asociado a un formulario se le asigna un ID único.
 
-# Manejo de Imagenes
+# Manejo de Imágenes
 
-Milf permite almacenar imagenes para los formularios, las imagenes quedan almacenadas en el sistema de archivos del servidor, y genera de forma automatica 3 tamaños (150px 300px y 600px) y tambien almacena la imagen en el tamaño original.
+Milf permite almacenar imágenes para los formularios, las imágenes quedan almacenadas en el sistema de archivos del servidor, y genera de forma automática 3 tamaños (150px 300px y 600px) igualmente almacena la imagen en el tamaño original.
 
 Lo siguiente es un ejemplo de como la **API** entrega un dato tipo **IMAGEN**:
 ~~~
@@ -99,11 +99,11 @@ https://tupale.co/milfs/images/secure/?file=full/7b2deb5cb4580984c8acd71c09e0f1f
 "5": "7b2deb5cb4580984c8acd71c09e0f1f1.jpg",
 ~~~
 
-Cada imagen queda codificada de la siguiente forma: 7b2deb5cb4580984c8acd71c09e0f1f1.jpg que sera el nombre de la imagen asignada por el sistema.
+Cada imagen queda codificada de la siguiente forma: 7b2deb5cb4580984c8acd71c09e0f1f1.jpg que será el nombre de la imagen asignada por el sistema.
 
 ## API Simple
 
-La api simple es una consulta que genera una api tipo clave / valor. Se utiliza agregando al final de cada dirección de acceso a una API el paremetro: &tipo=simple 
+La API simple es una consulta que genera una api tipo clave / valor. Se utiliza agregando al final de cada dirección de acceso a una API el parámetro: &tipo=simple 
 
 **Ejemplo:**
 https://tupale.co/milfs/api.php?id=6&tipo=simple 
