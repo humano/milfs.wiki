@@ -111,17 +111,17 @@ Otra opcion de visualización es la de un mapa, todos los formularios que tengan
 
 geo.php?id=ID_FORM
 
-** Ejemplo: **
+**Ejemplo:**
 
 http://datos.labmde.org/map.php?id=21
 
 #Portal
 
-** Ejemplo: **
+**Ejemplo:**
 http://datos.labmde.org/portal.php
 
 #Galeria
 
 
-** Ejemplo: **
+**Ejemplo:**
 http://datos.labmde.org/galeria.php
