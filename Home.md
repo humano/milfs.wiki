@@ -1,12 +1,12 @@
-#MILFS (Multi Interactive & Ligth Form System)
+# MILFS (Multi Interactive & Ligth Form System)
 
-#Soporte
+# Soporte
 Mesa de ayuda en Telegram 
-[Soporte Telegram](https://telegram.me/joinchat/024b4ee40207fce728654f5ebb98dd8d)
+[Soporte Telegram](https://t.me/tupale)
 
-![QR mesa de ayuda](http://qwerty.co/qr/?d=https://telegram.me/joinchat/024b4ee40207fce728654f5ebb98dd8d)
+![QR mesa de ayuda](http://qwerty.co/qr/?d=https://t.me/tupale)
 
-#Procesos
+# Procesos
 
 * Diseño de formularios
 * Captura de información
