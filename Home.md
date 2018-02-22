@@ -13,7 +13,7 @@ Mesa de ayuda en Telegram
 * Procesamiento de datos
 * Publicación
 
-#Características actuales
+# Características actuales
 
 * Manejo básico de usuarios
 * Diseño de formularios para la captura de datos
